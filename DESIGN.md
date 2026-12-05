@@ -48,3 +48,11 @@ Kontrast (WCAG) ověřen: text na --deep 14,6:1, --on-mute na --deep 8,0:1, čer
 - Obě stránky mají canonical a hreflang (cs, en, x-default = cs); anglická má vlastní `og-en.png`.
 - Anglický hlavní nadpis je o něco menší (clamp 36–72 px), protože je delší.
 - Každá změna českého textu se musí promítnout i do angličtiny (a naopak).
+
+## Bezpečnost a údržba
+
+- Žádné skripty, formuláře ani prvky třetích stran; vše (písma, logo, obrázky) z vlastního webu.
+- `Content-Security-Policy` v `<meta>`: default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests. Při přidání skriptu, formuláře nebo externího zdroje je nutné politiku rozšířit.
+- `referrer`: strict-origin-when-cross-origin.
+- HTTPS vynucené na GitHub Pages; certifikát se obnovuje automaticky.
+- Patička bez roku (© SUMWORLD s.r.o.), aby web nestárnul.
