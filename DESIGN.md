@@ -41,3 +41,10 @@ Kontrast (WCAG) ověřen: text na --deep 14,6:1, --on-mute na --deep 8,0:1, čer
 - U podpisu v O nás malý glóbus (místo fotky)
 - `og.png` 1200×630 – náhled pro sdílení na sítích
 - České texty: pevná mezera po jednopísmenných předložkách a spojkách
+
+## Jazykové verze
+
+- Čeština `/index.html`, britská angličtina `/en/index.html`; přepínač CS | EN v hlavičce (na mobilu vedle loga).
+- Obě stránky mají canonical a hreflang (cs, en, x-default = cs); anglická má vlastní `og-en.png`.
+- Anglický hlavní nadpis je o něco menší (clamp 36–72 px), protože je delší.
+- Každá změna českého textu se musí promítnout i do angličtiny (a naopak).
