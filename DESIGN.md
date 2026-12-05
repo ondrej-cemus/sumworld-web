@@ -24,12 +24,13 @@ Kontrast (WCAG) ověřen: text na --deep 14,6:1, --on-mute na --deep 8,0:1, čer
 - Nadpisy: Inter Tight 600/700, tracking −0,035 až −0,045 em
 - Text: Inter 400/500, 17 px, řádek 1,6
 - Úvodní nadpis clamp(40px, 6vw, 86px); nadpisy sekcí clamp(40px, 6vw, 84px)
+- Mobil (pod 760 px): logo nahoře, pod ním řádek odkazů Služby · O nás · Kontakt; glóbus 200 px, pod 480 px 160 px
 
 ## Tvar a pohyb
 
 - Karty: zaoblení 28 px (mobil 22 px), bez stínů; tlačítka plně zaoblená
 - Pohyb: nadpis vyjede při načtení, pražský poledník na glóbu se vykreslí, tečka na Praze pulzuje,
-  pás služeb běží, karty se při scrollu vynořují. Vše vypnuto při prefers-reduced-motion.
+  karty se při scrollu vynořují. Bez běžícího pásu. Vše vypnuto při prefers-reduced-motion.
 
 ## Obraz
 
