@@ -37,6 +37,7 @@ Kontrast (WCAG) ověřen: text na --deep 14,6:1, --on-mute na --deep 8,0:1, čer
 ## Obraz
 
 - Úvod: linkový glóbus (poledníky a rovnoběžky), zelený pražský poledník a tečka na Praze
+- Mobil a tablet (pod 860 px): glóbus velký (min(120vw, 600px)) za textem úvodu, přesahuje pravý okraj (right = −31 % šířky glóbu), linky tlumené (0,1 / 0,22), poledník tenčí (2 px, 75 %); tečka na Praze zůstává celá vidět. Text nad glóbem (z-index).
 - Logo: `logo-dark.svg` (vektor z původního PDF, optimalizovaný, světlé písmo pro tmavé pozadí)
 - U podpisu v O nás malý glóbus (místo fotky)
 - Karta Účetnictví (od 1060 px): ilustrační graf – 12 sloupců, hladká křivka s výplní, pulzující bod na konci (stejný motiv jako tečka na glóbu). Bez čísel a popisků, je to ilustrace, ne data. Sloupce a křivka se kreslí při scrollování (`animation-timeline: view()`); kde to prohlížeč neumí nebo je zapnutý omezený pohyb, zobrazí se hotový graf. Nahradil pruhovanou sigmu (v7.6).

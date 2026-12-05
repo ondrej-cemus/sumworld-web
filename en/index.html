@@ -118,8 +118,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--lime);outline-offset:
 @keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
 @keyframes pulse{from{opacity:.9;transform:scale(.5)}to{opacity:0;transform:scale(1.6)}}
 @media (prefers-reduced-motion:reduce){.mark .m{stroke-dashoffset:0}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.mark{width:200px;margin:0 0 0 auto}.hero{padding-top:40px;padding-bottom:40px}}
-@media(max-width:480px){.mark{width:160px;margin-top:-8px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:20px;position:relative}.hero .wrap>:not(.mark){position:relative;z-index:1}.mark{--gw:min(120vw,600px);position:absolute;width:var(--gw);right:calc(var(--gw)*-.31);top:-20px;margin:0;pointer-events:none}.mark .g{stroke-opacity:.1}.mark .o{stroke-opacity:.22}.mark .m{stroke-width:2;stroke-opacity:.75}.hero{padding-top:40px;padding-bottom:56px}}
 </style>
 <section class="band hero" aria-labelledby="h-hero">
   <div class="wrap">
@@ -188,7 +187,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--lime);outline-offset:
   <div class="wrap">
     <div class="svc-head">
       <h2 id="h-svc">What we do</h2>
-      <p>We focus on three areas: accounting, business management and finance, and company administration.</p>
+      <p>We focus mainly on these areas: accounting, business management and finance, and company administration.</p>
     </div>
     <article class="feat rv">
       <div>
