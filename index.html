@@ -30,7 +30,7 @@
 <style>
 /* VOICE confident, modern advisory firm; calm, bold type, one loud colour used sparingly
    IDEA the logo's world: extended wordmark lettering, the green globe and the sum sign
-   PICTURE line-drawn globe with the Prague meridian in lime; striped sigma in the accounting card
+   PICTURE line-drawn globe with the Prague meridian in lime; animated bar-and-trend chart in the accounting card
    COLOUR deep green #10230b bands, logo lime #88cf41 for actions and accents only, tint, paper, ink
    TYPE Archivo (self-hosted): slightly expanded only for the hero headline, normal width elsewhere + Inter text
    LAYOUT dark hero; accounting as the dominant full-width card, two calmer cards, quiet list of extras */
@@ -148,6 +148,17 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--lime);outline-offset:
 .feat li:last-child{border-bottom:1px solid color-mix(in srgb,var(--on) 16%,transparent)}
 .feat .sig{align-self:stretch;min-height:220px}
 .feat .sig svg{width:100%;height:100%;display:block}
+.feat .sig line{stroke:color-mix(in srgb,var(--on) 12%,transparent);stroke-width:1}
+.feat .sig .bar{fill:color-mix(in srgb,var(--on) 16%,transparent);transform-box:fill-box;transform-origin:50% 100%}
+.feat .sig .bar.lime{fill:var(--lime)}
+.feat .sig .area{fill:url(#sw-ag)}
+.feat .sig .trend{fill:none;stroke:var(--lime);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1}
+.feat .sig .dot{fill:var(--lime)}
+.feat .sig .ring{fill:none;stroke:var(--lime);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@supports (animation-timeline:view()){.feat .sig .bar{animation:grow linear both;animation-timeline:view();animation-range:entry calc(10% + var(--i)*3%) cover calc(28% + var(--i)*1.5%)}.feat .sig .area{animation:fade linear both;animation-timeline:view();animation-range:cover 30% cover 48%}.feat .sig .trend{stroke-dashoffset:1;animation:draw linear both;animation-timeline:view();animation-range:cover 18% cover 45%}}
+@keyframes grow{from{transform:scaleY(.06)}to{transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.feat .sig .trend{stroke-dashoffset:0}}
 @media(max-width:1060px){.feat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.feat .sig{display:none}}
 @media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr);border-radius:22px}}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
@@ -191,7 +202,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--lime);outline-offset:
         <li>Přehledy a&nbsp;controlling pro řízení firmy</li>
       </ul>
       <div class="sig" aria-hidden="true">
-        <svg viewBox="0 0 200 240" preserveAspectRatio="xMidYMid meet"><defs><pattern id="st" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="3" fill="#88cf41"/></pattern></defs><path d="M10 10H190V46H76L144 120L76 194H190V230H10V200L92 120L10 40Z" fill="url(#st)" stroke="#88cf41" stroke-width="1.5"/></svg>
+        <svg class="va" viewBox="0 0 200 270" preserveAspectRatio="xMidYMax meet"><g class="grid"><line x1="0" x2="200" y1="50" y2="50"/><line x1="0" x2="200" y1="117" y2="117"/><line x1="0" x2="200" y1="184" y2="184"/></g><rect class="bar" style="--i:0" x="8" y="190.0" width="9" height="60.0" rx="2"/><rect class="bar" style="--i:1" x="24" y="166.0" width="9" height="84.0" rx="2"/><rect class="bar" style="--i:2" x="40" y="178.0" width="9" height="72.0" rx="2"/><rect class="bar" style="--i:3" x="56" y="150.0" width="9" height="100.0" rx="2"/><rect class="bar" style="--i:4" x="72" y="160.0" width="9" height="90.0" rx="2"/><rect class="bar" style="--i:5" x="88" y="134.0" width="9" height="116.0" rx="2"/><rect class="bar" style="--i:6" x="104" y="146.0" width="9" height="104.0" rx="2"/><rect class="bar" style="--i:7" x="120" y="122.0" width="9" height="128.0" rx="2"/><rect class="bar" style="--i:8" x="136" y="130.0" width="9" height="120.0" rx="2"/><rect class="bar" style="--i:9" x="152" y="108.0" width="9" height="142.0" rx="2"/><rect class="bar" style="--i:10" x="168" y="116.0" width="9" height="134.0" rx="2"/><rect class="bar lime" style="--i:11" x="184" y="90.0" width="9" height="160.0" rx="2"/><line class="base" x1="0" x2="200" y1="250.5" y2="250.5"/><defs><linearGradient id="sw-ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#88cf41" stop-opacity=".28"/><stop offset="1" stop-color="#88cf41" stop-opacity="0"/></linearGradient></defs><path class="area" d="M12.5,156.0 C15.2,153.7 23.2,143.7 28.5,142.0 C33.8,140.3 39.2,149.0 44.5,146.0 C49.8,143.0 55.2,127.3 60.5,124.0 C65.8,120.7 71.2,128.3 76.5,126.0 C81.8,123.7 87.2,112.3 92.5,110.0 C97.8,107.7 103.2,114.3 108.5,112.0 C113.8,109.7 119.2,98.7 124.5,96.0 C129.8,93.3 135.2,98.3 140.5,96.0 C145.8,93.7 151.2,84.7 156.5,82.0 C161.8,79.3 167.2,83.7 172.5,80.0 C177.8,76.3 185.8,63.3 188.5,60.0 L188.5,250 L12.5,250Z"/><path class="trend" pathLength="1" d="M12.5,156.0 C15.2,153.7 23.2,143.7 28.5,142.0 C33.8,140.3 39.2,149.0 44.5,146.0 C49.8,143.0 55.2,127.3 60.5,124.0 C65.8,120.7 71.2,128.3 76.5,126.0 C81.8,123.7 87.2,112.3 92.5,110.0 C97.8,107.7 103.2,114.3 108.5,112.0 C113.8,109.7 119.2,98.7 124.5,96.0 C129.8,93.3 135.2,98.3 140.5,96.0 C145.8,93.7 151.2,84.7 156.5,82.0 C161.8,79.3 167.2,83.7 172.5,80.0 C177.8,76.3 185.8,63.3 188.5,60.0"/><circle class="ring" cx="188.5" cy="60.0" r="11"/><circle class="dot" cx="188.5" cy="60.0" r="5"/></svg>
       </div>
     </article>
     <div class="duo">
@@ -258,7 +269,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--lime);outline-offset:
 .contact .lead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px 48px}
 .contact .lead p{margin:14px 0 0;color:var(--on-mute);font-size:clamp(17px,1.5vw,20px);max-width:40ch}
 .contact .acts{margin:0}
-.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:clamp(32px,4vw,56px);padding-top:32px;border-top:1px solid color-mix(in srgb,var(--on) 18%,transparent)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:32px 48px;margin-top:clamp(32px,4vw,56px);padding-top:32px;border-top:1px solid color-mix(in srgb,var(--on) 18%,transparent)}
 .cgrid h3{font-family:"Inter SW",Inter,sans-serif;font-stretch:100%;font-size:15px;font-weight:500;letter-spacing:0;color:var(--on-mute);margin-bottom:12px}
 .cgrid p+h3{margin-top:24px}
 .cgrid p{margin:0}
@@ -267,11 +278,14 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--lime);outline-offset:
 dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 20px;margin:0;font-size:15px}
 dt{color:var(--on-mute)}dd{margin:0}
 .nw{white-space:nowrap}
-.iban span{white-space:nowrap}
+.iban{white-space:nowrap}
+.ids{container-type:inline-size}
+dt.full,dd.full{grid-column:1/-1}
+dt.full{margin-top:8px}
 .cur{display:inline-block;margin-left:6px;padding:0 8px;border:1px solid color-mix(in srgb,var(--on) 30%,transparent);border-radius:999px;font-size:13px;color:var(--on-mute);white-space:nowrap}
 @media(max-width:1100px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrid>div:last-child{grid-column:1/-1}}
 @media(max-width:620px){.cgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:420px){dl{grid-template-columns:minmax(0,1fr);gap:0}dt{margin-top:10px}dt:first-child{margin-top:0}}
+@container (max-width:320px){dl{grid-template-columns:minmax(0,1fr);gap:0}dt{margin-top:10px}dt:first-child{margin-top:0}}
 </style>
 <section class="band contact" id="kontakt" aria-labelledby="h-contact">
   <div class="wrap">
@@ -290,15 +304,15 @@ dt{color:var(--on-mute)}dd{margin:0}
         <h3>Telefon</h3><p><a class="nw" href="tel:+420777286910">+420 777 286 910</a></p>
         <h3>E-mail</h3><p><a href="mailto:ondrej.cemus@sumworld.cz">ondrej.cemus@sumworld.cz</a><br><a href="mailto:sumworld@sumworld.cz">sumworld@sumworld.cz</a></p>
       </div>
-      <div><h3>Sídlo a&nbsp;kancelář</h3><p>Altajská 1568/2<br>100&nbsp;00 Praha&nbsp;10 – Vršovice<br><a href="https://www.google.com/maps/search/?api=1&amp;query=SUMWORLD&amp;query_place_id=ChIJe1Ck0HmTC0cRK_TEychgawE">SUMWORLD na Google Mapách ↗</a></p></div>
-      <div><h3>Firemní údaje</h3>
+      <div><h3>Sídlo a&nbsp;kancelář</h3><p>Altajská 1568/2<br>100&nbsp;00 Praha&nbsp;10 – Vršovice<br><a href="https://www.google.com/maps/search/?api=1&amp;query=SUMWORLD&amp;query_place_id=ChIJe1Ck0HmTC0cRK_TEychgawE">SUMWORLD na Google Mapách&nbsp;↗</a></p></div>
+      <div class="ids"><h3>Firemní údaje</h3>
         <dl>
           <dt>IČO</dt><dd class="nw">28988663</dd>
           <dt>DIČ</dt><dd class="nw">CZ28988663</dd>
           <dt>Účet</dt><dd><span class="nw">28988663/5500</span> <span class="cur">CZK · EUR</span></dd>
           <dt>IBAN</dt><dd class="iban"><span>CZ97</span> <span>5500</span> <span>0000</span> <span>0000</span> <span>2898</span> <span>8663</span></dd>
           <dt>SWIFT</dt><dd class="nw">RZBCCZPP</dd>
-          <dt>Obchodní rejstřík</dt><dd>Městský soud v&nbsp;Praze, oddíl C, vložka 158135</dd>
+          <dt class="full">Obchodní rejstřík</dt><dd class="full">Městský soud v&nbsp;Praze, oddíl C, vložka&nbsp;158135</dd>
         </dl>
       </div>
     </div>

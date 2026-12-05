@@ -9,7 +9,7 @@ dalších služeb. Bez fotek ze stockových bank.
 | Token | Světlý | Tmavý režim | Role |
 |---|---|---|---|
 | --deep | #10230b | #0b1807 | hlavička, úvod, kontakt, hlavní karta služeb |
-| --lime | #88cf41 | #88cf41 | zelená z loga: jen tlačítka, glóbus, sigma a drobné akcenty |
+| --lime | #88cf41 | #88cf41 | zelená z loga: jen tlačítka, glóbus, graf v kartě účetnictví a drobné akcenty |
 | --tint | #e3efc9 | #22301a | světle zelená karta |
 | --paper | #f4f5ef | #121311 | pozadí světlých sekcí |
 | --card | #ffffff | #1b1c1a | bílé karty, sekce O nás |
@@ -39,6 +39,8 @@ Kontrast (WCAG) ověřen: text na --deep 14,6:1, --on-mute na --deep 8,0:1, čer
 - Úvod: linkový glóbus (poledníky a rovnoběžky), zelený pražský poledník a tečka na Praze
 - Logo: `logo-dark.svg` (vektor z původního PDF, optimalizovaný, světlé písmo pro tmavé pozadí)
 - U podpisu v O nás malý glóbus (místo fotky)
+- Karta Účetnictví (od 1060 px): ilustrační graf – 12 sloupců, hladká křivka s výplní, pulzující bod na konci (stejný motiv jako tečka na glóbu). Bez čísel a popisků, je to ilustrace, ne data. Sloupce a křivka se kreslí při scrollování (`animation-timeline: view()`); kde to prohlížeč neumí nebo je zapnutý omezený pohyb, zobrazí se hotový graf. Nahradil pruhovanou sigmu (v7.6).
+- Firemní údaje: IBAN se nikdy nezalamuje; popisky vedle hodnot, při úzkém sloupci (container query: CS < 320 px, EN < 400 px) pod sebou; Obchodní rejstřík vždy přes celou šířku.
 - `og.png` 1200×630 – náhled pro sdílení na sítích
 - České texty: pevná mezera po jednopísmenných předložkách a spojkách
 
