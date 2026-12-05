@@ -1,14 +1,15 @@
 # SUMWORLD s.r.o. — DESIGN.md
 
-Směr: sebevědomý moderní web poradenské firmy. Tmavě zelené pásy, zelená z loga, velká typografie,
-služby v „bento" mřížce, jemný pohyb. Bez fotek ze stockových bank.
+Směr: sebevědomý moderní web poradenské firmy. Tmavě zelené pásy, zelená z loga jen jako akcent,
+velká typografie. Účetnictví jako dominantní karta přes celou šířku, pod ní dvě klidnější karty a seznam
+dalších služeb. Bez fotek ze stockových bank.
 
 ## Barvy
 
 | Token | Světlý | Tmavý režim | Role |
 |---|---|---|---|
 | --deep | #10230b | #0b1807 | hlavička, úvod, kontakt, hlavní karta služeb |
-| --lime | #88cf41 | #88cf41 | zelená z loga: tlačítka, zvýraznění, pás služeb |
+| --lime | #88cf41 | #88cf41 | zelená z loga: jen tlačítka, glóbus, sigma a drobné akcenty |
 | --tint | #e3efc9 | #22301a | světle zelená karta |
 | --paper | #f4f5ef | #121311 | pozadí světlých sekcí |
 | --card | #ffffff | #1b1c1a | bílé karty, sekce O nás |
@@ -21,10 +22,11 @@ Kontrast (WCAG) ověřen: text na --deep 14,6:1, --on-mute na --deep 8,0:1, čer
 
 ## Typografie
 
-- Nadpisy: Inter Tight 600/700, tracking −0,035 až −0,045 em
-- Text: Inter 400/500, 17 px, řádek 1,6
-- Úvodní nadpis clamp(40px, 6vw, 86px); nadpisy sekcí clamp(40px, 6vw, 84px)
-- Mobil (pod 760 px): logo nahoře, pod ním řádek odkazů Služby · O nás · Kontakt; glóbus 200 px, pod 480 px 160 px
+- Písma jsou uložená přímo na webu ve složce `fonts/` (bez Google Fonts), oříznutá na české znaky.
+- Nadpisy: Archivo (variabilní, váha 500–800, šířka 100–115 %). Rozšířený řez (110 %) jen hlavní nadpis úvodu,
+  nadpisy sekcí 104 %, karty a ostatní nadpisy normální šířka, váha 620–680.
+- Text: Inter 400/500/600, 17 px, řádek 1,6.
+- Popisky nad nadpisy karet: 14 px, tlumená barva (ne zelená).
 
 ## Tvar a pohyb
 
@@ -35,5 +37,7 @@ Kontrast (WCAG) ověřen: text na --deep 14,6:1, --on-mute na --deep 8,0:1, čer
 ## Obraz
 
 - Úvod: linkový glóbus (poledníky a rovnoběžky), zelený pražský poledník a tečka na Praze
-- Logo: `logo-dark.svg` (vektor z původního PDF, světlé písmo pro tmavé pozadí)
+- Logo: `logo-dark.svg` (vektor z původního PDF, optimalizovaný, světlé písmo pro tmavé pozadí)
+- U podpisu v O nás malý glóbus (místo fotky)
+- `og.png` 1200×630 – náhled pro sdílení na sítích
 - České texty: pevná mezera po jednopísmenných předložkách a spojkách
